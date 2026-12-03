@@ -1,19 +1,11 @@
 {
   "original_assets": [
     {
-      "path": "img/SSIS-architecture.png",
-      "bytes": 2121836
-    },
-    {
-      "path": "img/SSIS-architecture.webp",
+      "path": "img/projects/sfa-data-warehouse/SSIS-architecture.webp",
       "bytes": 1357822
     },
     {
-      "path": "img/cms-architecture.png",
-      "bytes": 1516810
-    },
-    {
-      "path": "img/cms-architecture.webp",
+      "path": "img/projects/car-service-management-system/cms-architecture.webp",
       "bytes": 940618
     },
     {
@@ -21,19 +13,11 @@
       "bytes": 700726
     },
     {
-      "path": "img/reporting-warehouse.png",
-      "bytes": 1592799
-    },
-    {
-      "path": "img/reporting-warehouse.webp",
+      "path": "img/projects/analytics-reporting-database/reporting-warehouse.webp",
       "bytes": 1017728
     },
     {
-      "path": "img/snowflake-full-architecture.png",
-      "bytes": 1549615
-    },
-    {
-      "path": "img/snowflake-full-architecture.webp",
+      "path": "img/projects/retail-sales-data-platform/snowflake-full-architecture.webp",
       "bytes": 1028038
     },
     {
@@ -61,49 +45,65 @@
       "bytes": 382300
     },
     {
-      "path": "img/CKDu-multi-agent.png",
-      "bytes": 1742624
+      "path": "img/projects/ckdu-water-quality/CKDu-multi-agent.webp",
+      "bytes": 1217128
+    },
+    {
+      "path": "img/projects/sri-lanka-economic-outlook-2026/sri-lanka-economic-outlook-2026.webp",
+      "bytes": 147460
+    },
+    {
+      "path": "img/projects/sri-lanka-economic-outlook-2026/household_welfare_dashboard_2026.webp",
+      "bytes": 222818
+    },
+    {
+      "path": "img/projects/sri-lanka-economic-outlook-2026/household_financial_pressure_refined_2026.webp",
+      "bytes": 156494
+    },
+    {
+      "path": "img/projects/sri-lanka-economic-outlook-2026/real_wage_indices_vs_ncpi_sep2026.webp",
+      "bytes": 35564
     }
   ],
   "generated_assets": [
     {
-      "source": "img/SSIS-architecture.webp",
-      "output": "img/responsive/SSIS-architecture-480.webp",
+      "source": "img/projects/sfa-data-warehouse/SSIS-architecture.webp",
+      "output": "img/projects/sfa-data-warehouse/responsive/SSIS-architecture-480.webp",
       "width": 480,
       "bytes": 43910,
       "encoding": "WebP quality 92; lossless alpha"
     },
     {
-      "source": "img/SSIS-architecture.webp",
-      "output": "img/responsive/SSIS-architecture-800.webp",
+      "source": "img/projects/sfa-data-warehouse/SSIS-architecture.webp",
+      "output": "img/projects/sfa-data-warehouse/responsive/SSIS-architecture-800.webp",
       "width": 800,
       "bytes": 89802,
       "encoding": "WebP quality 92; lossless alpha"
     },
     {
-      "source": "img/SSIS-architecture.webp",
-      "output": "img/responsive/SSIS-architecture-1200.webp",
+      "source": "img/projects/sfa-data-warehouse/SSIS-architecture.webp",
+      "output": "img/projects/sfa-data-warehouse/responsive/SSIS-architecture-1200.webp",
       "width": 1200,
       "bytes": 155908,
       "encoding": "WebP quality 92; lossless alpha"
     },
     {
-      "source": "img/cms-architecture.webp",
-      "output": "img/responsive/cms-architecture-480.webp",
+      "source": "img/projects/car-service-management-system/cms-architecture.webp",
+      "output": "img/projects/car-service-management-system/responsive/cms-architecture-480.webp",
       "width": 480,
       "bytes": 36912,
       "encoding": "WebP quality 92; lossless alpha"
     },
     {
-      "source": "img/cms-architecture.webp",
-      "output": "img/responsive/cms-architecture-800.webp",
+      "source": "img/projects/car-service-management-system/cms-architecture.webp",
+      "output": "img/projects/car-service-management-system/responsive/cms-architecture-800.webp",
       "width": 800,
       "bytes": 77712,
       "encoding": "WebP quality 92; lossless alpha"
     },
     {
-      "source": "img/cms-architecture.webp",
-      "output": "img/responsive/cms-architecture-1200.webp",
+      "source": "img/projects/car-service-management-system/cms-architecture.webp",
+      "output": "img/projects/car-service-management-system/responsive/cms-architecture-1200.webp",
       "width": 1200,
       "bytes": 138380,
       "encoding": "WebP quality 92; lossless alpha"
@@ -158,43 +158,43 @@
       "encoding": "WebP quality 94; lossless alpha"
     },
     {
-      "source": "img/reporting-warehouse.webp",
-      "output": "img/responsive/reporting-warehouse-480.webp",
+      "source": "img/projects/analytics-reporting-database/reporting-warehouse.webp",
+      "output": "img/projects/analytics-reporting-database/responsive/reporting-warehouse-480.webp",
       "width": 480,
       "bytes": 37834,
       "encoding": "WebP quality 92; lossless alpha"
     },
     {
-      "source": "img/reporting-warehouse.webp",
-      "output": "img/responsive/reporting-warehouse-800.webp",
+      "source": "img/projects/analytics-reporting-database/reporting-warehouse.webp",
+      "output": "img/projects/analytics-reporting-database/responsive/reporting-warehouse-800.webp",
       "width": 800,
       "bytes": 83336,
       "encoding": "WebP quality 92; lossless alpha"
     },
     {
-      "source": "img/reporting-warehouse.webp",
-      "output": "img/responsive/reporting-warehouse-1200.webp",
+      "source": "img/projects/analytics-reporting-database/reporting-warehouse.webp",
+      "output": "img/projects/analytics-reporting-database/responsive/reporting-warehouse-1200.webp",
       "width": 1200,
       "bytes": 153040,
       "encoding": "WebP quality 92; lossless alpha"
     },
     {
-      "source": "img/snowflake-full-architecture.webp",
-      "output": "img/responsive/snowflake-full-architecture-480.webp",
+      "source": "img/projects/retail-sales-data-platform/snowflake-full-architecture.webp",
+      "output": "img/projects/retail-sales-data-platform/responsive/snowflake-full-architecture-480.webp",
       "width": 480,
       "bytes": 38180,
       "encoding": "WebP quality 92; lossless alpha"
     },
     {
-      "source": "img/snowflake-full-architecture.webp",
-      "output": "img/responsive/snowflake-full-architecture-800.webp",
+      "source": "img/projects/retail-sales-data-platform/snowflake-full-architecture.webp",
+      "output": "img/projects/retail-sales-data-platform/responsive/snowflake-full-architecture-800.webp",
       "width": 800,
       "bytes": 82590,
       "encoding": "WebP quality 92; lossless alpha"
     },
     {
-      "source": "img/snowflake-full-architecture.webp",
-      "output": "img/responsive/snowflake-full-architecture-1200.webp",
+      "source": "img/projects/retail-sales-data-platform/snowflake-full-architecture.webp",
+      "output": "img/projects/retail-sales-data-platform/responsive/snowflake-full-architecture-1200.webp",
       "width": 1200,
       "bytes": 151340,
       "encoding": "WebP quality 92; lossless alpha"
@@ -221,32 +221,109 @@
       "encoding": "lossless"
     },
     {
-      "source": "img/CKDu-multi-agent.png",
-      "output": "img/CKDu-multi-agent.webp",
-      "width": 1672,
-      "bytes": 1217128,
-      "encoding": "lossless; exact source pixels"
-    },
-    {
-      "source": "img/CKDu-multi-agent.webp",
-      "output": "img/responsive/CKDu-multi-agent-480.webp",
+      "source": "img/projects/ckdu-water-quality/CKDu-multi-agent.webp",
+      "output": "img/projects/ckdu-water-quality/responsive/CKDu-multi-agent-480.webp",
       "width": 480,
       "bytes": 122608,
       "encoding": "lossless"
     },
     {
-      "source": "img/CKDu-multi-agent.webp",
-      "output": "img/responsive/CKDu-multi-agent-800.webp",
+      "source": "img/projects/ckdu-water-quality/CKDu-multi-agent.webp",
+      "output": "img/projects/ckdu-water-quality/responsive/CKDu-multi-agent-800.webp",
       "width": 800,
       "bytes": 310608,
       "encoding": "lossless"
     },
     {
-      "source": "img/CKDu-multi-agent.webp",
-      "output": "img/responsive/CKDu-multi-agent-1200.webp",
+      "source": "img/projects/ckdu-water-quality/CKDu-multi-agent.webp",
+      "output": "img/projects/ckdu-water-quality/responsive/CKDu-multi-agent-1200.webp",
       "width": 1200,
       "bytes": 654738,
       "encoding": "lossless"
+    },
+    {
+      "source": "img/projects/sri-lanka-economic-outlook-2026/sri-lanka-economic-outlook-2026.webp",
+      "output": "img/projects/sri-lanka-economic-outlook-2026/responsive/sri-lanka-economic-outlook-2026-480.webp",
+      "width": 480,
+      "bytes": 28236,
+      "encoding": "WebP quality 92; lossless alpha"
+    },
+    {
+      "source": "img/projects/sri-lanka-economic-outlook-2026/sri-lanka-economic-outlook-2026.webp",
+      "output": "img/projects/sri-lanka-economic-outlook-2026/responsive/sri-lanka-economic-outlook-2026-800.webp",
+      "width": 800,
+      "bytes": 56356,
+      "encoding": "WebP quality 92; lossless alpha"
+    },
+    {
+      "source": "img/projects/sri-lanka-economic-outlook-2026/sri-lanka-economic-outlook-2026.webp",
+      "output": "img/projects/sri-lanka-economic-outlook-2026/responsive/sri-lanka-economic-outlook-2026-1200.webp",
+      "width": 1200,
+      "bytes": 91500,
+      "encoding": "WebP quality 92; lossless alpha"
+    },
+    {
+      "source": "img/projects/sri-lanka-economic-outlook-2026/household_welfare_dashboard_2026.webp",
+      "output": "img/projects/sri-lanka-economic-outlook-2026/responsive/household_welfare_dashboard_2026-480.webp",
+      "width": 480,
+      "bytes": 14698,
+      "encoding": "WebP quality 92; lossless alpha"
+    },
+    {
+      "source": "img/projects/sri-lanka-economic-outlook-2026/household_welfare_dashboard_2026.webp",
+      "output": "img/projects/sri-lanka-economic-outlook-2026/responsive/household_welfare_dashboard_2026-800.webp",
+      "width": 800,
+      "bytes": 26456,
+      "encoding": "WebP quality 92; lossless alpha"
+    },
+    {
+      "source": "img/projects/sri-lanka-economic-outlook-2026/household_welfare_dashboard_2026.webp",
+      "output": "img/projects/sri-lanka-economic-outlook-2026/responsive/household_welfare_dashboard_2026-1200.webp",
+      "width": 1200,
+      "bytes": 46006,
+      "encoding": "WebP quality 92; lossless alpha"
+    },
+    {
+      "source": "img/projects/sri-lanka-economic-outlook-2026/household_financial_pressure_refined_2026.webp",
+      "output": "img/projects/sri-lanka-economic-outlook-2026/responsive/household_financial_pressure_refined_2026-480.webp",
+      "width": 480,
+      "bytes": 11170,
+      "encoding": "WebP quality 92; lossless alpha"
+    },
+    {
+      "source": "img/projects/sri-lanka-economic-outlook-2026/household_financial_pressure_refined_2026.webp",
+      "output": "img/projects/sri-lanka-economic-outlook-2026/responsive/household_financial_pressure_refined_2026-800.webp",
+      "width": 800,
+      "bytes": 24258,
+      "encoding": "WebP quality 92; lossless alpha"
+    },
+    {
+      "source": "img/projects/sri-lanka-economic-outlook-2026/household_financial_pressure_refined_2026.webp",
+      "output": "img/projects/sri-lanka-economic-outlook-2026/responsive/household_financial_pressure_refined_2026-1200.webp",
+      "width": 1200,
+      "bytes": 43892,
+      "encoding": "WebP quality 92; lossless alpha"
+    },
+    {
+      "source": "img/projects/sri-lanka-economic-outlook-2026/real_wage_indices_vs_ncpi_sep2026.webp",
+      "output": "img/projects/sri-lanka-economic-outlook-2026/responsive/real_wage_indices_vs_ncpi_sep2026-480.webp",
+      "width": 480,
+      "bytes": 5734,
+      "encoding": "WebP quality 92; lossless alpha"
+    },
+    {
+      "source": "img/projects/sri-lanka-economic-outlook-2026/real_wage_indices_vs_ncpi_sep2026.webp",
+      "output": "img/projects/sri-lanka-economic-outlook-2026/responsive/real_wage_indices_vs_ncpi_sep2026-800.webp",
+      "width": 800,
+      "bytes": 10610,
+      "encoding": "WebP quality 92; lossless alpha"
+    },
+    {
+      "source": "img/projects/sri-lanka-economic-outlook-2026/real_wage_indices_vs_ncpi_sep2026.webp",
+      "output": "img/projects/sri-lanka-economic-outlook-2026/responsive/real_wage_indices_vs_ncpi_sep2026-1200.webp",
+      "width": 1200,
+      "bytes": 16432,
+      "encoding": "WebP quality 92; lossless alpha"
     }
   ],
   "portrait_master": {

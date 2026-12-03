@@ -354,6 +354,7 @@ section {
   background: var(--surface);
   transition: border-color 180ms ease, background 180ms ease, transform 180ms ease;
 }
+.skill-card--wide { grid-column: 1 / -1; }
 .skill-card:hover { transform: translateY(-2px); border-color: #596575; background: var(--surface-hover); }
 .skill-icon { width: 25px; height: 25px; margin-bottom: .85rem; color: var(--accent); }
 .skill-group-title { margin: 0 0 .3rem; color: var(--text); font-size: .88rem; font-weight: 600; }
@@ -617,9 +618,8 @@ footer span { color: var(--text-muted); font-size: .68rem; }
 #projects .section-heading { margin: 0; max-width: 620px; }
 #projects .section-heading > span { color: var(--accent); }
 #projects .projects-intro { margin: 0; max-width: 370px; font-size: .9rem; line-height: 1.8; }
-.projects-showcase { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; align-items: start; }
+.projects-showcase { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; align-items: stretch; }
 #projects .project-card { display: flex; flex-direction: column; padding: 0; gap: 0; overflow: hidden; border: 1px solid #3b434e; border-radius: 12px; background: #292f38; }
-#projects .project-card:nth-child(even) { margin-top: 4rem; }
 #projects .project-card:hover { transform: translateY(-4px); background: #292f38; border-color: #64748b; }
 #projects .project-image-wrap { flex: none; order: 0; margin: 0; width: 100%; aspect-ratio: 1.55; padding: 1rem; border-radius: 0; border-bottom: 1px solid #3b434e; background: #e8edf3; }
 #projects .project-image { display: block; height: 100%; width: 100%; object-fit: contain; border-radius: 4px; }
@@ -628,9 +628,14 @@ footer span { color: var(--text-muted); font-size: .68rem; }
 #projects .project-number { display: inline-flex; order: 0; align-items: center; justify-content: center; width: 28px; height: 28px; border: 1px solid #4a5360; border-radius: 6px; font-size: .65rem; }
 #projects .project-title { order: 0; margin: 0; font-size: clamp(1.35rem, 2.1vw, 1.8rem); line-height: 1.2; letter-spacing: -.035em; }
 #projects .project-desc { margin: 0; color: var(--text-secondary); font-size: .85rem; line-height: 1.8; }
+.project-gallery { display: grid; width: 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .55rem; }
+#projects .project-gallery-item { position: static; display: flex; min-width: 0; height: auto; width: auto; flex-direction: column; gap: .4rem; padding: .4rem; border: 1px solid #414a57; border-radius: 7px; background: #242a32; color: var(--text-secondary); font: inherit; font-size: .62rem; text-align: left; }
+#projects .project-gallery-item:hover { transform: translateY(-2px); border-color: #64748b; background: #242a32; color: var(--text); }
+.project-gallery-item img { display: block; width: 100%; aspect-ratio: 1.5; border-radius: 4px; background: #e8edf3; object-fit: cover; }
+.project-gallery-item span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 #projects .tags { margin: .25rem 0; gap: .4rem; }
 #projects .tag { background: #323b47; border-color: transparent; padding: .3rem .55rem; font-size: .65rem; }
-.project-actions { display: flex; width: 100%; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; margin-top: .5rem; padding-top: 1rem; border-top: 1px solid #414a57; }
+.project-actions { display: flex; width: 100%; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; margin-top: auto; padding-top: 1rem; border-top: 1px solid #414a57; }
 #projects .project-details-button { position: static; width: auto; height: auto; min-height: 44px; padding: 0; gap: .5rem; border: 0; border-radius: 0; background: transparent; color: var(--text); font: inherit; font-size: .75rem; font-weight: 600; }
 #projects .project-details-button:hover { color: var(--accent); transform: none; }
 #projects .project-link { margin: 0; min-height: 44px; font-size: .75rem; }
@@ -638,11 +643,9 @@ footer span { color: var(--text-muted); font-size: .68rem; }
   #projects .projects-header { grid-template-columns: minmax(0, 1fr); gap: 1rem; margin-bottom: 2rem; }
   #projects .projects-intro { max-width: 560px; }
   .projects-showcase { gap: 1rem; }
-  #projects .project-card:nth-child(even) { margin-top: 2rem; }
 }
 @media (max-width: 600px) {
   .projects-showcase { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
-  #projects .project-card:nth-child(even) { margin-top: 0; }
   #projects .project-image-wrap { padding: .65rem; }
   .project-content { padding: 1.25rem; }
 }
