@@ -13,9 +13,9 @@ Decimal KB (1,000 bytes). Before is the WebP already served by the site, not the
 | Retail / Snowflake | 1,549.6 KB | 1,028.0 KB | 38.2 KB | 82.6 KB | 151.3 KB |
 | Car service | 1,516.8 KB | 940.6 KB | 36.9 KB | 77.7 KB | 138.4 KB |
 | Reporting database | 1,592.8 KB | 1,017.7 KB | 37.8 KB | 83.3 KB | 153.0 KB |
-| USJP crest | 603.0 KB | 382.3 KB | 12.3 KB at 96px | — | — |
-| UCSC crest | 27.9 KB | 13.7 KB | 3.7 KB at 96px | — | — |
-| Rahula crest | 175.4 KB | 130.3 KB | 7.9 KB at 96px | — | — |
+| USJP crest | 603.0 KB | 382.3 KB | 12.3 KB at 96px | - | - |
+| UCSC crest | 27.9 KB | 13.7 KB | 3.7 KB at 96px | - | - |
+| Rahula crest | 175.4 KB | 130.3 KB | 7.9 KB at 96px | - | - |
 
 Previously served images total **5,571,276 bytes**. One 800px variant per photograph/diagram plus all 96px logos totals **414,516 bytes**, saving **5,156,760 bytes (92.6%)**. The 480px set totals 206,832 bytes; the largest set totals 738,762 bytes (86.7% saving). These are asset-size scenarios, not measured browser transfers: actual selection depends on viewport and pixel density, lazy loading, cache and whether previews are opened. Storing multiple variants increases repository size while reducing ordinary page transfers.
 
